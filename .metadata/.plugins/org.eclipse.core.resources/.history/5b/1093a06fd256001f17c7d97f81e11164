@@ -1,0 +1,14 @@
+package com.multithreading;
+
+public class Thread2
+{
+	Demo1 demo1;
+	Demo2 demo2;
+	public Thread2(Demo1 demo1,Demo2 demo2)
+	{
+		this.demo1 = demo1;
+		this.demo1 = demo1;
+	}
+	public void run()
+
+}

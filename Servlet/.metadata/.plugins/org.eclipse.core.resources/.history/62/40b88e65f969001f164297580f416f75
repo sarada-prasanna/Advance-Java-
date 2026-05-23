@@ -1,0 +1,18 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<%!
+   public boolean isEven(int a)
+   {
+	    return (a%2 == 0 ? a + " it is a even number" : a+" it is odd number")
+   }%>
+   
+   <%isEven(10);%>
+</body>
+</html>

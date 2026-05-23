@@ -1,0 +1,15 @@
+<%@page import="javax.xml.crypto.Data"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1>Today date is
+<span style="color:red"><%new Data %></span>
+</h1>
+</body>
+</html>

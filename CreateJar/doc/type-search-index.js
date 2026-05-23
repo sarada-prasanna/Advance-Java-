@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"com.pack","l":"CountDigit"},{"p":"com.pack","l":"Employee"}];updateSearchResults();

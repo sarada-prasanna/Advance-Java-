@@ -1,0 +1,36 @@
+package com.callable.statement;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class DataInputDynamicallyInStoreProcedure
+{
+	public static void main(String[] args) 
+	{
+		try 
+		{
+			//load and register the Driver
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			//Establish the connection 
+			Connection con = DriverManager.
+					getConnection("jdbc:mysql://localhost:3306/first_jdbc","root","root");
+			//Create a platform 
+			java.sql.CallableStatement cs = con.prepareCall("call dynamicData(?,?,?,?,?)");
+			
+			cs.setInt(1, 500);
+			cs.setString(2, "virat");
+			cs.setInt(3, 35);
+			cs.setString(4, "virat@gmail.com");
+			cs.setString(5, "vs675");
+			
+			int row = cs.executeUpdate();
+			System.out.println(row + " rows is inserted : ");
+			//
+			
+		} catch (Exception e) {
+			// TODO: handle exception
+		}
+		
+	}
+
+}

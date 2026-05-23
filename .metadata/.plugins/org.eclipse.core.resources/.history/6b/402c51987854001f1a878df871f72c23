@@ -1,0 +1,18 @@
+package com.jspyder.controller;
+
+public class Main
+{
+	public static void main(String[] args)
+	{
+		try
+		{
+			//Scanne
+		} 
+		catch(Exception e) 
+		{
+			e.printStackTrace();
+		}
+		
+	}
+
+}

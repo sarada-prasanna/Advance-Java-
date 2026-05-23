@@ -1,0 +1,14 @@
+package pack2;
+
+import com.jspyder.pak2.Laptop;
+
+public class Main2 
+{
+	public static void main(String[] args)
+	{
+		Laptop laptop = new Laptop();
+		laptop.setLaptopName("hp pavilion");
+		laptop.setPrice(50000);
+		
+	}
+}

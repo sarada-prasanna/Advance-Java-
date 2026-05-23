@@ -1,0 +1,11 @@
+package sort.student;
+
+class Student2 implements Comparable<Student2>
+{
+	
+}
+public class SortStudentByLength2
+{
+	
+
+}

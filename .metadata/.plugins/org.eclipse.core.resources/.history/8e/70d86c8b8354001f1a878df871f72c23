@@ -1,0 +1,68 @@
+package com.jspyder.controller;
+
+import java.util.Scanner;
+
+import com.jspyder.dao.DataBaseOperation;
+import com.jspyder.dto.Employee;
+
+public class Main
+{
+	public static void main(String[] args)
+	{
+		Employee employee = new Employee();
+		Scanner scanner = new Scanner(System.in);
+
+		DataBaseOperation dataBaseOperation = new DataBaseOperation();
+		try
+		{
+			boolean continueTheProgram = true;
+			do 
+			{
+				System.out.println("Press-1.Insert Employee             :");
+				System.out.println("Press-2.Fetch Employee By Id        :");
+				System.out.println("Press-3.Fetch All                   :");
+				System.out.println("Press-4.Update Employee             :");
+				System.out.println("Press-5.Delete Employees By Id      :");
+				System.out.println("Press-6.Stop/Exist the Program      :");
+				System.out.println("Press-7.Choose Your Choices         :");
+				
+				int option = scanner.nextInt();
+				scanner.nextLine();
+				
+				switch(option)
+				{
+				      case 1:
+				    	  System.out.println("Insert Employee");
+				    	  break;
+				      case 2:
+				    	  System.out.println("Fetch Employee By Id");
+				    	  break;
+				      case 3:
+				    	  System.out.println("fetch All");
+				    	  break;
+				      case 4:
+				    	  System.out.println("Update Emplouyee");
+				    	  break;
+				      case 5:
+				    	  System.out.println("Delete Employees By Id");
+				    	  break;
+				      case 6:
+				    	  continueTheProgram = false;
+				    	  System.out.println("staop program");
+				    	  break;
+				      default:
+				    	  System.out.println("Invalid choices");
+				}
+			} 
+			while(continueTheProgram);
+			
+		} 
+		catch(Exception e) 
+		{
+			e.printStackTrace();
+		}
+		scanner.close();
+		
+	}
+
+}

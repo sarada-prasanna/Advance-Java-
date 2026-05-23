@@ -1,0 +1,18 @@
+package com.properties;
+
+import java.io.File;
+
+public class ConnectionUsingProperties
+{
+	public static void main(String[] args)
+	{
+		try 
+		{
+			File file = new File(C:\\Users\\Sarada prasanna\OneDrive\Desktop\AdvanceJava\UnderStandingProperties\lib);
+		}
+		catch(Exception e)
+		{
+			e.printStackTrace();
+		}
+	}
+}

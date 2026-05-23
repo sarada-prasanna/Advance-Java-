@@ -1,0 +1,5 @@
+127.0.0.1 - - [31/Aug/2024:18:33:45 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [31/Aug/2024:18:33:47 +0530] "GET /Generate_Captch/ HTTP/1.1" 200 163
+0:0:0:0:0:0:0:1 - - [31/Aug/2024:18:33:47 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [31/Aug/2024:18:33:51 +0530] "GET /Generate_Captch/generate HTTP/1.1" 200 139
+0:0:0:0:0:0:0:1 - - [31/Aug/2024:18:34:02 +0530] "GET /Generate_Captch/usercaptch?userCaptch=0731&submit= HTTP/1.1" 200 31

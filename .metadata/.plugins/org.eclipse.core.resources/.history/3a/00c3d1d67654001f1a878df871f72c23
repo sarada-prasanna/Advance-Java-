@@ -1,0 +1,10 @@
+package com.jspyder.dto;
+
+import java.security.interfaces.RSAMultiPrimePrivateCrtKey;
+
+public class Employee 
+{
+	private int id;
+	
+
+}

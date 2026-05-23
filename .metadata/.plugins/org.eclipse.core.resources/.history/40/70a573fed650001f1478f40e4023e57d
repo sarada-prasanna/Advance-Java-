@@ -1,0 +1,32 @@
+package com.prepared.statement;
+
+import java.util.Scanner;
+
+public class DataInsertUsingForLoopInStatement
+{
+	public static void main(String[] args)
+	{
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter id :");
+		int id = sc.nextInt();
+		
+		sc.nextLine();
+		
+		System.out.println("Enter name : ");
+		String name = sc.next();
+		
+		System.out.println("Enter age : ");
+		int age = sc.nextInt();
+		
+		sc.nextLine();
+		
+		System.out.println("Enter email : ");
+		String email = sc.next();
+		
+		System.out.println("Enter phone number : ");
+		int phone = sc.nextInt();
+		
+		
+	}
+
+}

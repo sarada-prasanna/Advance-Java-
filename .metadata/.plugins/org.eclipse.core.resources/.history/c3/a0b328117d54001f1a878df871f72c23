@@ -1,0 +1,39 @@
+package com.jspyder.dao;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+import com.jspyder.dto.Employee;
+
+public class DataBaseOperation
+{
+	public void insertEmployee(Employee employee)
+	{
+		try
+		{
+			//load and register the driver.
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			//Establish the connection
+			Connection connection = DriverManager.
+					getConnection("jdbc:mysql://loclahost:3306/assignment3","root","root");
+			//Create a platform
+			java.sql.PreparedStatement pst = connection.
+					prepareStatement("insert into user_details(name,age,mobile,email,password) values(?,?,?,?,?)");
+			//set user details
+			pst.setString(1, employee.getName());
+			pst.setInt(2, employee.getAge());
+			pst.setLong(3, employee.getMobile());
+			pst.setString(4, employee.getEmail());
+			pst.setString(5, employee.getPassword());
+			//Execute query
+			int row = pst.executeUpdate();
+			System.out.println(row+" number of rows inserted : ");
+			//close the connection
+			connection.close();
+		} 
+		catch(Exception e) 
+		{
+			e.printStackTrace();
+		}
+	}
+}

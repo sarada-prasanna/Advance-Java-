@@ -1,0 +1,20 @@
+package com.properties;
+
+import java.io.File;
+import java.io.FileInputStream;
+
+public class ConnectionUsingProperties
+{
+	public static void main(String[] args)
+	{
+		try 
+		{
+			File file=new File("C:\\Users\\Sarada prasanna\\OneDrive\\Desktop\\AdvanceJava\\UnderStandingProperties\\lib");
+			FileInputStream fin  = new FileInputStream(file);
+		}
+		catch(Exception e)
+		{
+			e.printStackTrace();
+		}
+	}
+}

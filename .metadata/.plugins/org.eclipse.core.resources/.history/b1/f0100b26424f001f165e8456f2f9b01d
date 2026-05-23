@@ -1,0 +1,18 @@
+package com.properties;
+
+import java.io.File;
+
+public class ConnectionUsingProperties
+{
+	public static void main(String[] args)
+	{
+		try 
+		{
+			File
+		}
+		catch(Exception e)
+		{
+			e.printStackTrace();
+		}
+	}
+}

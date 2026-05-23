@@ -1,0 +1,32 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<%!int a = 20;
+   public String isEven(int a)
+   {
+	     if(a%2 == 0)
+	     {
+	    	 return  (a + " is even number");
+	     }
+	     else
+	     {
+	    	return (a + " is odd number");
+	     }
+   }
+%>
+<%! int b = 40;
+ public String isEven2(int a)
+ {
+	 return a%2 == 0 ? (a + " is even number ") : (a + "is odd number");
+ }%>
+   
+  <h1><%=isEven(a)%></h1>
+  <h1><%=isEven2(a) %></h1>
+</body>
+</html>

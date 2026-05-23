@@ -1,0 +1,11 @@
+package com.jspyder.pak1;
+
+import javax.management.loading.PrivateClassLoader;
+
+public class Employee 
+{
+	public static void main(String [] args)
+	{
+		Priva
+	}
+}

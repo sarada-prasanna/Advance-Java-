@@ -1,0 +1,50 @@
+package com.jspyder.pak1;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
+import java.util.ListIterator;
+
+public class Employee 
+{
+	public static void main(String [] args)
+	{
+		System.out.println("Hello");
+		int a = 10;
+		System.out.println("number is : "+a);
+		System.out.println(a);
+		ArrayList<Integer> ar = new ArrayList<>(); 
+		List<Integer> list = new List<Integer>() {
+			
+			@Override
+			public <T> T[] toArray(T[] a) {
+				// TODO Auto-generated method stub
+				return null;
+			}
+			
+			@Override
+			public Object[] toArray() {
+				// TODO Auto-generated method stub
+				return null;
+			}
+			
+			@Override
+			public List<Integer> subList(int fromIndex, int toIndex) {
+				// TODO Auto-generated method stub
+				return null;
+			}
+			
+			@Override
+			public int size() {
+				// TODO Auto-generated method stub
+				return 0;
+			}
+			
+			@Override
+			public Integer set(int index, Integer element) {
+		<Integer> listIterator(int index) {
+				// TODO Auto-generated method stub
+	
+	}
+}

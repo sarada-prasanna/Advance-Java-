@@ -1,0 +1,31 @@
+package sort.student;
+
+class Student2 implements Comparable<Student2>
+{
+	
+	private int id;
+	private String name;
+	private int marks;
+	public Student2(int id,String name,int marks)
+	{
+		this.id = id;
+		this.name = name;
+		this.marks = marks;
+	}
+
+	@Override
+	public int compareTo(Student2 o) 
+	{
+		int compareLength = Integer.compare(this.name.length(),o.name.length());
+		if(compareLength==0)
+		{
+			return this.name.compareTo(o.name);
+		}
+	}
+	
+}
+public class SortStudentByLength2
+{
+	
+
+}

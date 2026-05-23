@@ -1,0 +1,32 @@
+package com.jspyder.controller;
+
+import java.util.Scanner;
+
+import com.jspyder.dao.DataBaseOperation;
+import com.jspyder.dto.Employee;
+
+public class Main
+{
+	public static void main(String[] args)
+	{
+		Employee employee = new Employee();
+		Scanner scanner = new Scanner(System.in);
+
+		DataBaseOperation dataBaseOperation = new DataBaseOperation();
+		try
+		{
+			do 
+			{
+				
+			} 
+			while(condition);
+			
+		} 
+		catch(Exception e) 
+		{
+			e.printStackTrace();
+		}
+		
+	}
+
+}

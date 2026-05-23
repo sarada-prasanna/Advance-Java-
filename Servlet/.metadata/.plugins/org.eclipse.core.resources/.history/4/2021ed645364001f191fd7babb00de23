@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<form action="register">
+<input type="text" name="name" placeholder="Enter a number">
+<input type="number" name="regdNo" placeholder="">
+<input type="email" name="email" placeholder="Enter a email">
+<input type="password" name="password" placeholder="Enter a password">
+</form>
+</body>
+</html>

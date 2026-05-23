@@ -1,0 +1,103 @@
+package com.jspyder.dao;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.jspyder.dto.Employee;
+
+public class DataBaseOperation
+{
+	private Connection connection;
+	private java.sql.PreparedStatement pst;
+	public DataBaseOperation()
+	{
+		try 
+		{
+			//load and register the driver.
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			//Establish the connection
+			connection = DriverManager.
+					getConnection("jdbc:mysql://localhost:3306/assignment3","root","root");
+		}
+		catch(Exception e) 
+		{
+			e.printStackTrace();
+		}
+	}
+	public void insertEmployee(Employee employee)
+	{
+		try
+		{
+			//Create a platform
+			pst = connection.
+					prepareStatement("insert into employee(name,age,mobile,email,password) values(?,?,?,?,?)");
+			//set user details
+			pst.setString(1, employee.getName());
+			pst.setInt(2, employee.getAge());
+			pst.setLong(3, employee.getMobile());
+			pst.setString(4, employee.getEmail());
+			pst.setString(5, employee.getPassword());
+			//Execute query
+			int row = pst.executeUpdate();
+			System.out.println(row+" number of rows inserted : ");
+			//close the connection
+			connection.close();
+		} 
+		catch(Exception e) 
+		{
+			e.printStackTrace();
+		}
+	}
+	public Employee fetchEmployeeById(int id)
+	{
+		try 
+		{
+			//Create a statement
+			pst = connection.prepareStatement("select * from employee where id=?");
+			pst.setInt(1, id);
+			ResultSet rst = pst.executeQuery();
+			if(rst.next())
+			{
+				return new Employee(
+						rst.getInt("id");
+						r
+						);
+						
+			}
+		} 
+		catch(Exception e) 
+		{
+			e.printStackTrace();
+		}
+		return null;
+	}
+	public List<Employee> fetchAllDataFromEmployee()
+	{
+		List<Employee> employees = new ArrayList<>();
+		try 
+		{
+			//Create a statement 
+			java.sql.PreparedStatement pst = connection.prepareStatement("select * from user_details");
+			ResultSet resultSet = pst.executeQuery();
+			while(resultSet.next())
+			{
+				employees.add(new Employee());
+				System.out.println("Employee Name      : "+resultSet.getString("name"));
+				System.out.println("Employee age       : "+resultSet.getInt("age"));
+				System.out.println("Employee mobile no : "+resultSet.getLong("mobile"));
+				System.out.println("Employee email     : "+resultSet.getString("email"));
+				System.out.println("Employee password  : "+resultSet.getString("password"));
+				System.out.println("----------------------------------");
+			}
+		} 
+		catch(Exception e)
+		{
+			e.printStackTrace();
+		}
+		return employees;
+	}
+}
+

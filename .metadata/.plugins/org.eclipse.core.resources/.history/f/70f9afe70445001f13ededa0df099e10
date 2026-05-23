@@ -1,0 +1,9 @@
+package com.jspyder.pak2;
+
+public class Laptop
+{
+	private String laptopName;
+	private long price;
+	
+
+}

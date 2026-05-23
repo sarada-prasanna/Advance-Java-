@@ -1,0 +1,8 @@
+package com.org;
+
+import javax.servlet.GenericServlet;
+
+public class FirstServlet extends GenericServlet
+{
+
+}

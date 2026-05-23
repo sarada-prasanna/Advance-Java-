@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>Create Cookies</h1>
+	<h3>
+		<a href="create">Create Cookies</a>
+	</h3>
+	<br>
+	<h3>View cookies</h3>
+	<h3><a href="view">view co</a></h3>
+</body>
+</html>

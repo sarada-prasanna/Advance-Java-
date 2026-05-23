@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+	version="4.0">
+	<display-name>ServletConfig</display-name>
+	<servlet>
+		<servlet-name>mobiles</servlet-name>
+		<servlet-class>com.org.ServletConfigExample</servlet-class>
+		<inti-param>
+		   <param-name>image1</param-name>
+		</inti-param>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>mobiles</servlet-name>
+		<url-pattern>/mobile</url-pattern>
+	</servlet-mapping>
+</web-app>

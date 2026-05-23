@@ -1,0 +1,43 @@
+package com.jspyder.controller;
+
+import java.util.Scanner;
+
+import com.jspyder.dto.Employee;
+
+public class Main
+{
+	public static void main(String[] args)
+	{
+		Employee employee = new Employee();
+		try
+		{
+			Scanner scanner = new Scanner(System.in);
+			System.out.print("Enter employee name : ");
+			String name = scanner.next();
+			System.out.print("Enter employee age : ");
+			int age=scanner.nextInt();
+			System.out.print("Enter employee mobile no. : ");
+			long mobile = scanner.nextLong();
+			scanner.nextLine();
+			System.out.print("Enter emplyee email : ");
+			String email = scanner.next();
+			System.out.print("Enter password :");
+			String password = scanner.next();
+			
+			employee.setName(name);
+			employee.setAge(age);
+			employee.setMobile(mobile);
+			employee.setEmail(email);
+			employee.setPassword(password);
+			
+			
+			
+		} 
+		catch(Exception e) 
+		{
+			e.printStackTrace();
+		}
+		
+	}
+
+}

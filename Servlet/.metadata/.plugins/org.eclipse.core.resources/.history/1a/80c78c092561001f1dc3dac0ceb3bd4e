@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+.ph {
+	width: 160px;
+	height: 200px;
+}
+
+.parent-div {
+	display: flex;
+	flex-direction: column;
+	flex-wrap: wrap;
+	border:1px solid #f00;
+}
+
+.child-div {
+	margin: 25px; margin-left : 50px;
+	margin-bottom: 35px;
+	margin-left: 50px;
+	border:0.6px solid black;
+	border-left:none;
+	boder-right:none;
+}
+
+ul {
+	list-style: circle;
+	padding: 10;
+}
+
+li {
+	margin-bottom: 10px;
+}
+</style>
+</head>
+<body>
+	<h1>Flipkart</h1>
+	<h3>
+		<a href="mobile">mobiles</a>
+	</h3>
+	<div class="parent-div">
+		<div class="child-div">
+			<img class="ph" alt="" src="phone1.jpg">
+			<ul>
+				<li>iQOO z7s 5G</li>
+				<li>Price : 25000</li>
+			</ul>
+		</div>
+		<div class="child-div">
+			<img class="ph" alt="" src="phone2.jpg">
+			<ul>
+				<li>iphone 14</li>
+				<li>Price : 85000</li>
+			</ul>
+		</div>
+		<br>
+		<div class="child-div">
+			<img class="ph" alt="" src="phone3.jpg">
+			<ul>
+				<li>samsung galaxy s23</li>
+				<li>Price : 100000</li>
+			</ul>
+		</div>
+	</div>
+</body>
+</html>

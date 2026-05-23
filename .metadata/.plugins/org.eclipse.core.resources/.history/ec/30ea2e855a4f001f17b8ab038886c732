@@ -1,0 +1,5 @@
+user=root
+password=root
+driver=com.mysql.cj.jdbc.Driver
+url=
+select=select * from first_jdbc.student

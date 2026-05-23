@@ -1,0 +1,10 @@
+package com.jspyder.pak1;
+
+public class Employee 
+{
+	private String nameString;
+	public static void main(String [] args)
+	{
+		
+	}
+}

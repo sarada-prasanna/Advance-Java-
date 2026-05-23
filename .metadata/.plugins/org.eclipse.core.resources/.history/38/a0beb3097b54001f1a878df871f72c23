@@ -1,0 +1,8 @@
+package com.jspyder.dao;
+
+import com.jspyder.dto.Employee;
+
+public class DataBaseOperation
+{
+	public void insertEmployee(Employee)
+}

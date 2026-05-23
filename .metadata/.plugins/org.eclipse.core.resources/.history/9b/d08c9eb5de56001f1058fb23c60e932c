@@ -1,0 +1,22 @@
+package sort.student;
+
+class Student2 implements Comparable<Student2>
+{
+	
+	private int id;
+	private String name;
+	private int marks;
+	public Student2(int id,)
+
+	@Override
+	public int compareTo(Student2 o) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+	
+}
+public class SortStudentByLength2
+{
+	
+
+}

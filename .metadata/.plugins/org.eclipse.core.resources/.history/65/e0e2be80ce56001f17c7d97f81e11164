@@ -1,0 +1,11 @@
+package com.file;
+
+public class ReadeFile 
+{
+	public static void main(String[] args)
+	{
+		
+		
+	}
+
+}

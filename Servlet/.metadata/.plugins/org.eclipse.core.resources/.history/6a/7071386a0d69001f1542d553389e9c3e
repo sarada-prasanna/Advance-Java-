@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+.main-div {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	border: 2px solid saddlebrown;
+	height: 300px;
+	width: 400px;
+	display: grid;
+	grid-gap: 30px;
+}
+
+.table {
+	border-collapse: separate;
+	border-spacing: 22px;
+}
+
+#p1 {
+	margin-left: 22px;
+}
+
+p a {
+	margin-left: 10px;
+}
+</style>
+</head>
+<body>
+	<div class="main-div">
+		<form action="login" method="post">
+			<table class="table">
+				<tr>
+					<td>Enter Your Email :</td>
+					<td><input type="email" name="email"></td>
+				</tr>
+				<tr>
+					<td>Enter Your Password :</td>
+					<td><input type="password" name="password"></td>
+				</tr>
+				<tr>
+					<td colspan="2" align="center"><input id="login" type="submit"
+						name="login"></td>
+				</tr>
+			</table>
+		</form>
+		<p id="p1">
+			Don't Have Account!!! <a href="index.html">
+				<button>Register</button>
+			</a>
+		</p>
+	</div>
+</body>
+</html>

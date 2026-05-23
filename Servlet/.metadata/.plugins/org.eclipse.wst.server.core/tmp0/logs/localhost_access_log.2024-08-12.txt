@@ -1,0 +1,11 @@
+127.0.0.1 - - [12/Aug/2024:19:54:54 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [12/Aug/2024:19:54:56 +0530] "GET /my_second_servlet/index.html HTTP/1.1" 200 560
+0:0:0:0:0:0:0:1 - - [12/Aug/2024:19:54:56 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [12/Aug/2024:19:54:59 +0530] "GET /my_second_servlet/firstServlet HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [12/Aug/2024:19:55:25 +0530] "GET /my_second_servlet/firstServlet HTTP/1.1" 200 -
+127.0.0.1 - - [12/Aug/2024:19:55:58 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [12/Aug/2024:19:55:59 +0530] "GET /my_second_servlet/index.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [12/Aug/2024:19:56:01 +0530] "GET /my_second_servlet/firstServlet HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [12/Aug/2024:19:56:04 +0530] "GET /my_second_servlet/secondServlet HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [12/Aug/2024:19:56:10 +0530] "GET /my_second_servlet/firstServlet HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [12/Aug/2024:19:56:13 +0530] "GET /my_second_servlet/secondServlet HTTP/1.1" 200 -

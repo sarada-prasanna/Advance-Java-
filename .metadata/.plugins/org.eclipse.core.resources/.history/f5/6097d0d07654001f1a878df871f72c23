@@ -1,0 +1,7 @@
+package com.jspyder.dto;
+
+public class Employee 
+{
+	
+
+}

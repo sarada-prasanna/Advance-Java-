@@ -1,0 +1,9 @@
+package com.org;
+
+import javax.servlet.Servlet;
+
+public class MyFirstServlet implements Servlet
+{
+	
+
+}

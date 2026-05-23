@@ -1,0 +1,79 @@
+package com.jspyder.dao;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.jspyder.dto.Employee;
+
+public class DataBaseOperation
+{
+	private Connection connection;
+	public DataBaseOperation()
+	{
+		try 
+		{
+			//load and register the driver.
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			//Establish the connection
+			connection = DriverManager.
+					getConnection("jdbc:mysql://localhost:3306/assignment3","root","root");
+		}
+		catch(Exception e) 
+		{
+			e.printStackTrace();
+		}
+	}
+	public void insertEmployee(Employee employee)
+	{
+		try
+		{
+			//Create a platform
+			java.sql.PreparedStatement pst = connection.
+					prepareStatement("insert into user_details(name,age,mobile,email,password) values(?,?,?,?,?)");
+			//set user details
+			pst.setString(1, employee.getName());
+			pst.setInt(2, employee.getAge());
+			pst.setLong(3, employee.getMobile());
+			pst.setString(4, employee.getEmail());
+			pst.setString(5, employee.getPassword());
+			//Execute query
+			int row = pst.executeUpdate();
+			System.out.println(row+" number of rows inserted : ");
+			//close the connection
+			connection.close();
+		} 
+		catch(Exception e) 
+		{
+			e.printStackTrace();
+		}
+	}
+	public List<Employee> fetchEmployeeById()
+	{
+		List<Employee> employees = new ArrayList<>();
+		try 
+		{
+			//Create a statement 
+			java.sql.PreparedStatement pst = connection.prepareStatement("select * from user_details");
+			ResultSet resultSet = pst.executeQuery();
+			while(resultSet.next())
+			{
+				employees.add(new Employee());
+				System.out.println(resultSet.getString("name"));
+				System.out.print(resultSet.getInt("age"));
+				System.out.println(resultSet.getLong("mobile"));
+				System.out.println(resultSet.getString("email"));
+				System.out.println(resultSet.getString("password")
+);
+			}
+		} 
+		catch(Exception e)
+		{
+			e.printStackTrace();
+		}
+		return employees;
+	}
+}
+

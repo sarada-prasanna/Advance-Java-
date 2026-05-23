@@ -1,0 +1,9 @@
+package com.properties;
+
+public class ConnectionUsingProperties
+{
+	public static void main(String[] args)
+	{
+		
+	}
+}

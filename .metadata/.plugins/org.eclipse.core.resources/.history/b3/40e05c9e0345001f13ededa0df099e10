@@ -1,0 +1,6 @@
+package com.jspyder.pak1;
+
+public class Employee 
+{
+	private String nameString;}
+}

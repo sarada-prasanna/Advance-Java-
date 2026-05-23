@@ -1,0 +1,7 @@
+package com.file;
+
+import java.io.Serializable;
+
+public class Student implements Serializable{
+
+}
